@@ -1,0 +1,138 @@
+[
+  {
+    "id": "job_001",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp Inc.",
+    "location": "San Francisco, CA",
+    "salary_range": "$120,000 - $180,000",
+    "description": "We are looking for a Senior Software Engineer with expertise in Python, React, and cloud technologies. You will be responsible for designing and implementing scalable web applications, working with cross-functional teams, and mentoring junior developers.",
+    "required_skills": ["Python", "React", "AWS", "Docker", "SQL", "JavaScript", "REST APIs"]
+  },
+  {
+    "id": "job_002",
+    "title": "Machine Learning Engineer",
+    "company": "AI Solutions Ltd.",
+    "location": "New York, NY",
+    "salary_range": "$140,000 - $200,000",
+    "description": "Join our ML team to build and deploy machine learning models. Work with large datasets, implement deep learning solutions, and collaborate with data scientists to solve complex problems.",
+    "required_skills": ["Python", "Machine Learning", "TensorFlow", "PyTorch", "Data Science", "SQL", "AWS"]
+  },
+  {
+    "id": "job_003",
+    "title": "Full Stack Developer",
+    "company": "StartupXYZ",
+    "location": "Remote",
+    "salary_range": "$90,000 - $130,000",
+    "description": "We need a Full Stack Developer to build our next-generation web platform. You'll work with modern frameworks like React and Node.js, design databases, and create RESTful APIs.",
+    "required_skills": ["React", "Node.js", "JavaScript", "MongoDB", "Express", "HTML", "CSS", "Git"]
+  },
+  {
+    "id": "job_004",
+    "title": "Data Scientist",
+    "company": "Analytics Pro",
+    "location": "Boston, MA",
+    "salary_range": "$110,000 - $160,000",
+    "description": "Analyze complex datasets, build predictive models, and provide data-driven insights. Work with Python, SQL, and statistical methods to solve business problems.",
+    "required_skills": ["Python", "Data Science", "SQL", "Pandas", "NumPy", "Scikit-learn", "Statistics"]
+  },
+  {
+    "id": "job_005",
+    "title": "DevOps Engineer",
+    "company": "Cloud Services Co.",
+    "location": "Seattle, WA",
+    "salary_range": "$115,000 - $170,000",
+    "description": "Manage cloud infrastructure, automate deployments, and ensure system reliability. Work with Kubernetes, Docker, CI/CD pipelines, and monitoring tools.",
+    "required_skills": ["AWS", "Docker", "Kubernetes", "CI/CD", "Linux", "Python", "Terraform"]
+  },
+  {
+    "id": "job_006",
+    "title": "Frontend Developer",
+    "company": "Design Studio",
+    "location": "Austin, TX",
+    "salary_range": "$85,000 - $120,000",
+    "description": "Create beautiful and responsive user interfaces. Work with React, TypeScript, and modern CSS frameworks to build engaging web experiences.",
+    "required_skills": ["React", "TypeScript", "HTML", "CSS", "JavaScript", "Git", "UI/UX"]
+  },
+  {
+    "id": "job_007",
+    "title": "Backend Developer",
+    "company": "API Masters",
+    "location": "Chicago, IL",
+    "salary_range": "$100,000 - $145,000",
+    "description": "Build robust backend services and APIs. Work with Python, FastAPI, databases, and microservices architecture to support our platform.",
+    "required_skills": ["Python", "FastAPI", "PostgreSQL", "REST APIs", "Docker", "SQL", "Git"]
+  },
+  {
+    "id": "job_008",
+    "title": "React Developer",
+    "company": "Web Innovations",
+    "location": "Denver, CO",
+    "salary_range": "$95,000 - $135,000",
+    "description": "Develop dynamic React applications with modern hooks and state management. Collaborate with designers and backend teams to deliver high-quality features.",
+    "required_skills": ["React", "JavaScript", "TypeScript", "Redux", "HTML", "CSS", "Git"]
+  },
+  {
+    "id": "job_009",
+    "title": "Python Developer",
+    "company": "Code Labs",
+    "location": "Remote",
+    "salary_range": "$90,000 - $140,000",
+    "description": "Write clean Python code for web applications and data processing. Work with Django/Flask, databases, and third-party APIs.",
+    "required_skills": ["Python", "Django", "Flask", "SQL", "REST APIs", "Git", "PostgreSQL"]
+  },
+  {
+    "id": "job_010",
+    "title": "Cloud Architect",
+    "company": "Infrastructure Solutions",
+    "location": "San Jose, CA",
+    "salary_range": "$130,000 - $190,000",
+    "description": "Design and implement cloud infrastructure solutions. Lead architecture decisions, optimize costs, and ensure scalability and security.",
+    "required_skills": ["AWS", "Cloud Architecture", "Docker", "Kubernetes", "Terraform", "Python", "Linux"]
+  },
+  {
+    "id": "job_011",
+    "title": "MongoDB Developer",
+    "company": "Database Experts",
+    "location": "Portland, OR",
+    "salary_range": "$100,000 - $150,000",
+    "description": "Design and optimize MongoDB databases. Build efficient queries, implement data models, and ensure database performance.",
+    "required_skills": ["MongoDB", "NoSQL", "Python", "Node.js", "Database Design", "Indexing"]
+  },
+  {
+    "id": "job_012",
+    "title": "React Native Developer",
+    "company": "Mobile First",
+    "location": "Miami, FL",
+    "salary_range": "$95,000 - $140,000",
+    "description": "Build cross-platform mobile applications with React Native. Create smooth user experiences and integrate with backend APIs.",
+    "required_skills": ["React Native", "JavaScript", "TypeScript", "Mobile Development", "APIs", "Git"]
+  },
+  {
+    "id": "job_013",
+    "title": "AI Engineer",
+    "company": "Future Tech",
+    "location": "Cambridge, MA",
+    "salary_range": "$125,000 - $185,000",
+    "description": "Develop AI solutions using machine learning and deep learning. Work on NLP, computer vision, and recommendation systems.",
+    "required_skills": ["Python", "Machine Learning", "PyTorch", "TensorFlow", "AI", "NLP", "Deep Learning"]
+  },
+  {
+    "id": "job_014",
+    "title": "SQL Database Developer",
+    "company": "Data Systems Inc.",
+    "location": "Dallas, TX",
+    "salary_range": "$85,000 - $125,000",
+    "description": "Design and maintain SQL databases. Write complex queries, optimize performance, and ensure data integrity.",
+    "required_skills": ["SQL", "PostgreSQL", "Database Design", "Query Optimization", "ETL", "Data Modeling"]
+  },
+  {
+    "id": "job_015",
+    "title": "Full Stack Engineer",
+    "company": "Tech Startup Hub",
+    "location": "Remote",
+    "salary_range": "$105,000 - $155,000",
+    "description": "End-to-end development of web applications. Work with React frontend and Python/FastAPI backend. Experience with Docker and cloud deployment preferred.",
+    "required_skills": ["React", "Python", "FastAPI", "PostgreSQL", "Docker", "AWS", "Git", "JavaScript"]
+  }
+]
+
